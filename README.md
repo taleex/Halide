@@ -1,21 +1,32 @@
 
-# Halide
+<p align="center">
+  <img src="assets/halide-logo.svg" alt="Halide" width="520">
+</p>
 
-**A dark theme for Visual Studio Code.**
-
-A minimal dark interface built around deep blacks, clean contrast and vibrant accents.
+<p align="center">
+  A dark theme for Visual Studio Code.
+</p>
 
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=taleex.halide">
-    <img src="https://img.shields.io/visual-studio-marketplace/v/taleex.halide?style=flat-square&label=Version" alt="Visual Studio Marketplace Version">
+    <img src="https://img.shields.io/visual-studio-marketplace/v/taleex.halide?style=flat-square&label=Version" alt="Version">
   </a>
   <a href="https://marketplace.visualstudio.com/items?itemName=taleex.halide">
     <img src="https://img.shields.io/visual-studio-marketplace/i/taleex.halide?style=flat-square&label=Installs" alt="Installs">
+  </a>
+  <a href="https://buymeacoffee.com/taleex">
+    <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=000000" alt="Buy Me a Coffee">
   </a>
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License">
   </a>
 </p>
+
+<p align="center">
+  A minimal dark interface built around deep blacks, clean contrast and vibrant accents.
+</p>
+
+---
 
 ## Preview
 
@@ -43,7 +54,7 @@ A minimal dark interface built around deep blacks, clean contrast and vibrant ac
 
 ## Installation
 
-1. Open **Extensions** in VS Code (`Ctrl + Shift + X`).
+1. Open Extensions in VS Code (`Ctrl + Shift + X`).
 2. Search for **Halide**.
 3. Click **Install**.
 4. Open the Command Palette (`Ctrl + Shift + P`).
@@ -55,16 +66,14 @@ A minimal dark interface built around deep blacks, clean contrast and vibrant ac
 Enjoying Halide? Consider supporting its development.
 
 <p align="center">
-  <a href="https://buymeacoffee.com/taleex" target="_blank">
+  <a href="https://buymeacoffee.com/taleex">
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="180">
   </a>
 </p>
 
-Every contribution is appreciated.
-
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
 
 ## Credits
 
