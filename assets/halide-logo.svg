@@ -1,17 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 260" width="840" height="260" role="img" aria-label="Halide">
+  <rect width="840" height="260" fill="#0A0A0A" />
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180">
-  <defs>
-    <linearGradient id="halide" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#00FFE7"/>
-      <stop offset="50%" stop-color="#FF0078"/>
-      <stop offset="100%" stop-color="#EFFF2F"/>
-    </linearGradient>
-  </defs>
-  <rect width="720" height="180" rx="16" fill="#0A0A0A"/>
-  <path d="M45 42 L45 138 L77 138 L77 105 L111 105 L111 138 L143 138 L143 42 L111 42 L111 76 L77 76 L77 42 Z"
-        fill="none" stroke="url(#halide)" stroke-width="8" stroke-linejoin="round"/>
-  <text x="180" y="115" font-family="Arial, Helvetica, sans-serif"
-        font-size="82" font-weight="700" fill="#FFFFFF">Halide</text>
-  <text x="184" y="148" font-family="Arial, Helvetica, sans-serif"
-        font-size="15" letter-spacing="5" fill="#D4D4D4">DARK THEME FOR VS CODE</text>
+  <!-- Hexagonal Aperture + H Emblem -->
+  <g transform="translate(152, 130)">
+    <!-- Outer Hexagon (6 segmented precision strokes with exact mitre vertices) -->
+    <polygon points="0,-88 76.2,-44 69.8,-40.3 0,-80.6" fill="#00FFE7" />
+    <polygon points="76.2,-44 76.2,44 69.8,40.3 69.8,-40.3" fill="#D4D4D4" />
+    <polygon points="76.2,44 0,88 0,80.6 69.8,40.3" fill="#8A8A8A" />
+    <polygon points="0,88 -76.2,44 -69.8,40.3 0,80.6" fill="#EFFF2F" />
+    <polygon points="-76.2,44 -76.2,-44 -69.8,-40.3 -69.8,40.3" fill="#D4D4D4" />
+    <polygon points="-76.2,-44 0,-88 0,-80.6 -69.8,-40.3" fill="#FFFFFF" />
+
+    <!-- Inner Aperture Shutter Blades -->
+    <line x1="-18" y1="-64" x2="-36" y2="-10" stroke="#00FFE7" stroke-width="6.5" stroke-linecap="butt" />
+    <line x1="-6" y1="-70" x2="49" y2="-38" stroke="#EFFF2F" stroke-width="6.5" stroke-linecap="butt" />
+    <line x1="12" y1="-45" x2="62" y2="-16" stroke="#8A8A8A" stroke-width="6.5" stroke-linecap="butt" />
+    <line x1="48" y1="-7" x2="25" y2="60" stroke="#FF0078" stroke-width="6.5" stroke-linecap="butt" />
+    <line x1="34" y1="23" x2="-22" y2="55" stroke="#EFFF2F" stroke-width="6.5" stroke-linecap="butt" />
+    <line x1="-62" y1="16" x2="-8" y2="48" stroke="#8A8A8A" stroke-width="6.5" stroke-linecap="butt" />
+
+    <!-- Bold Geometric H Monogram in Center -->
+    <rect x="-24" y="-22" width="11" height="44" fill="#00FFE7" />
+    <rect x="-13" y="-5.5" width="26" height="11" fill="#00D8C8" />
+    <rect x="13" y="-22" width="11" height="44" fill="#FF0078" />
+  </g>
+
+  <!-- Vector Wordmark: H A L I D E -->
+  <g transform="translate(278, 76)" fill="#FFFFFF">
+    <path d="M 0,0 H 9.5 V 27.5 H 38.5 V 0 H 48 V 66 H 38.5 V 36.5 H 9.5 V 66 H 0 Z" />
+    <path d="M 76,0 H 86 L 111,66 H 101 L 94.8,48.5 H 67.2 L 61,66 H 51 Z M 81,11 L 70.2,40.5 H 91.8 Z" />
+    <path d="M 134,0 H 143.5 V 57.5 H 178 V 66 H 134 Z" />
+    <rect x="200" y="0" width="9.5" height="66" />
+    <path d="M 234,0 H 258 C 276.5,0 288,13.2 288,33 C 288,52.8 276.5,66 258,66 H 234 Z M 243.5,8.5 V 57.5 H 257.5 C 270.5,57.5 278.2,47.8 278.2,33 C 278.2,18.2 270.5,8.5 257.5,8.5 Z" />
+    <path d="M 312,0 H 357 V 8.5 H 321.5 V 28.5 H 352.5 V 37 H 321.5 V 57.5 H 357 V 66 H 312 Z" />
+  </g>
+
+  <!-- Tri-Color Accent Bar -->
+  <rect x="278" y="162" width="126" height="7.5" fill="#00FFE7" />
+  <rect x="404" y="162" width="126" height="7.5" fill="#EFFF2F" />
+  <rect x="530" y="162" width="126" height="7.5" fill="#FF0078" />
 </svg>
+
