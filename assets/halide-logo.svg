@@ -1,0 +1,17 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180">
+  <defs>
+    <linearGradient id="halide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00FFE7"/>
+      <stop offset="50%" stop-color="#FF0078"/>
+      <stop offset="100%" stop-color="#EFFF2F"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="180" rx="16" fill="#0A0A0A"/>
+  <path d="M45 42 L45 138 L77 138 L77 105 L111 105 L111 138 L143 138 L143 42 L111 42 L111 76 L77 76 L77 42 Z"
+        fill="none" stroke="url(#halide)" stroke-width="8" stroke-linejoin="round"/>
+  <text x="180" y="115" font-family="Arial, Helvetica, sans-serif"
+        font-size="82" font-weight="700" fill="#FFFFFF">Halide</text>
+  <text x="184" y="148" font-family="Arial, Helvetica, sans-serif"
+        font-size="15" letter-spacing="5" fill="#D4D4D4">DARK THEME FOR VS CODE</text>
+</svg>
