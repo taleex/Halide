@@ -5,7 +5,7 @@
   "publisher":"taleex",
   "version": "0.0.1",
   "license": "MIT",
-  "icon": "assets/logo.svg",
+  "icon": "assets/logo.png",
    "repository": { "type": "git", "url": "https://github.com/taleex/Halide" },
   "engines": {
     "vscode": "^1.74.0"
