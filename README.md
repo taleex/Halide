@@ -8,13 +8,13 @@
 
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=taleex.halide">
-    <img src="https://img.shields.io/visual-studio-marketplace/v/taleex.halide.svg?style=flat-square&label=Version&color=00FFE7&labelColor=141414" alt="Version">
+    <img src="https://img.shields.io/visual-studio-marketplace/v/taleex.halide.svg?style=flat-square&label=Version&color=007A74&labelColor=141414" alt="Version">
   </a>
   <a href="https://marketplace.visualstudio.com/items?itemName=taleex.halide">
-    <img src="https://img.shields.io/visual-studio-marketplace/i/taleex.halide.svg?style=flat-square&label=Installs&color=EFFF2F&labelColor=141414" alt="Installs">
+    <img src="https://img.shields.io/visual-studio-marketplace/i/taleex.halide.svg?style=flat-square&label=Installs&color=7A7400&labelColor=141414" alt="Installs">
   </a>
   <a href="LICENSE">
-    <img src="https://img.shields.io/badge/License-MIT-FF0078?style=flat-square&labelColor=141414" alt="MIT License">
+    <img src="https://img.shields.io/badge/License-MIT-9E004A?style=flat-square&labelColor=141414" alt="MIT License">
   </a>
 </p>
 
@@ -23,11 +23,11 @@
 ## Preview
 
 <p align="center">
-  <img src="assets/Sxrqe9wW-default.jpeg" alt="Halide - Editor Preview" width="100%">
+  <img src="assets/default.jpeg" alt="Halide - Editor Preview" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/Sxrqe9wW-commandPalette.jpeg" alt="Halide - Command Palette" width="100%">
+  <img src="assets/commandPalette.jpeg" alt="Halide - Command Palette" width="100%">
 </p>
 
 ## Color Palette
