@@ -1,12 +1,12 @@
 {
   "name": "Halide",
-  "displayName": "Halide",
-  "description": "Halide: dark theme",
+  "displayName": "Hush",
+  "description": "Hush: dark theme",
   "publisher":"taleex",
   "version": "0.0.1",
   "license": "MIT",
-  "icon": "assets/logo.png",
-   "repository": { "type": "git", "url": "https://github.com/taleex/Halide" },
+  "icon": "assets/Hush.jpg",
+   "repository": { "type": "git", "url": "https://github.com/taleex/Hush" },
   "engines": {
     "vscode": "^1.74.0"
   },
@@ -16,7 +16,7 @@
   "contributes": {
     "themes": [
       {
-        "label": "Halide: darker",
+        "label": "Hush: darker",
         "uiTheme": "vs-dark",
         "path": "./themes/taleex-color-theme.json"
       }
