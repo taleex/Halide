@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/halide-logo.svg" alt="Halide" width="520">
+  <img src="assets/halide-logo.png" alt="Halide" width="520">
 </p>
 
 <p align="center">
