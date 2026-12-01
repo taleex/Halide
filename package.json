@@ -1,7 +1,7 @@
 {
   "name": "Halide",
   "displayName": "Halide",
-  "description": "personal taste",
+  "description": "Halide: dark theme",
   "publisher":"taleex",
   "version": "0.0.1",
   "license": "MIT",
@@ -16,7 +16,7 @@
   "contributes": {
     "themes": [
       {
-        "label": "taleex",
+        "label": "Halide: darker",
         "uiTheme": "vs-dark",
         "path": "./themes/taleex-color-theme.json"
       }
