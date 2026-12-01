@@ -57,7 +57,7 @@ If you like using **Halide**, you can support its development:
 
 <p align="center">
   <a href="https://buymeacoffee.com/taleex">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Buy Me a Coffee">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="220">
   </a>
 </p>
 
