@@ -23,11 +23,11 @@
 ## Preview
 
 <p align="center">
-  <img src="assets/default.jpeg" alt="Halide - Editor Preview" width="100%">
+  <img src="assets/default.jpeg" alt="Hush - Editor Preview" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/commandPalette.jpeg" alt="Halide - Command Palette" width="100%">
+  <img src="assets/commandPalette.jpeg" alt="Hush - Command Palette" width="100%">
 </p>
 
 ## Color Palette
