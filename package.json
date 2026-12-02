@@ -1,12 +1,16 @@
+
 {
-  "name": "Hushit",
+  "name": "hushit",
   "displayName": "Hushit",
   "description": "Hushit: dark theme",
-  "publisher":"taleex",
+  "publisher": "taleex",
   "version": "0.0.1",
   "license": "MIT",
-  "icon": "assets/Hush.jpg",
-   "repository": { "type": "git", "url": "https://github.com/taleex/Hush" },
+  "icon": "assets/Hushit.jpg",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/taleex/Hushit"
+  },
   "engines": {
     "vscode": "^1.74.0"
   },
