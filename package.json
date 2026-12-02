@@ -1,7 +1,7 @@
 {
-  "name": "Hush-taleex",
-  "displayName": "Hush",
-  "description": "Hush: dark theme",
+  "name": "Hushit",
+  "displayName": "Hushit",
+  "description": "Hushit: dark theme",
   "publisher":"taleex",
   "version": "0.0.1",
   "license": "MIT",
@@ -16,7 +16,7 @@
   "contributes": {
     "themes": [
       {
-        "label": "Hush: darker",
+        "label": "Hushit: darker",
         "uiTheme": "vs-dark",
         "path": "./themes/taleex-color-theme.json"
       }
