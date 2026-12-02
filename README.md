@@ -1,5 +1,6 @@
+
 <p align="center">
-  <img src="assets/Hush-logo.jpg" alt="Hush" width="520">
+  <img src="assets/Hushit-logo.jpg" alt="Hushit" width="520">
 </p>
 
 <p align="center">
@@ -7,11 +8,11 @@
 </p>
 
 <p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=taleex.hush">
-    <img src="https://img.shields.io/visual-studio-marketplace/v/taleex.hush.svg?style=flat-square&label=Version&color=007A74&labelColor=141414" alt="Version">
+  <a href="https://marketplace.visualstudio.com/items?itemName=taleex.hushit">
+    <img src="https://img.shields.io/visual-studio-marketplace/v/taleex.hushit.svg?style=flat-square&label=Version&color=007A74&labelColor=141414" alt="Version">
   </a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=taleex.hush">
-    <img src="https://img.shields.io/visual-studio-marketplace/i/taleex.hush.svg?style=flat-square&label=Installs&color=7A7400&labelColor=141414" alt="Installs">
+  <a href="https://marketplace.visualstudio.com/items?itemName=taleex.hushit">
+    <img src="https://img.shields.io/visual-studio-marketplace/i/taleex.hushit.svg?style=flat-square&label=Installs&color=7A7400&labelColor=141414" alt="Installs">
   </a>
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/License-MIT-9E004A?style=flat-square&labelColor=141414" alt="MIT License">
@@ -23,11 +24,11 @@
 ## Preview
 
 <p align="center">
-  <img src="assets/default.jpeg" alt="Hush - Editor Preview" width="100%">
+  <img src="assets/default.jpeg" alt="Hushit - Editor Preview" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/commandPalette.jpeg" alt="Hush - Command Palette" width="100%">
+  <img src="assets/commandPalette.jpeg" alt="Hushit - Command Palette" width="100%">
 </p>
 
 ## Color Palette
@@ -47,13 +48,13 @@
 ## Installation
 
 1. Open **Extensions** in VS Code (`Ctrl+Shift+X` or `Cmd+Shift+X`).
-2. Search for **Hush**.
+2. Search for **Hushit**.
 3. Click **Install**.
-4. Open the Command Palette (`Ctrl+Shift+P` or `Cmd+Shift+P`), select **Preferences: Color Theme**, and choose **Hush Dark**.
+4. Open the Command Palette (`Ctrl+Shift+P` or `Cmd+Shift+P`), select **Preferences: Color Theme**, and choose **Hushit: darker**.
 
 ## Support
 
-If you like using **Hush**, you can support its development:
+If you like using **Hushit**, you can support its development:
 
 <p align="center">
   <a href="https://buymeacoffee.com/taleex">
