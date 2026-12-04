@@ -4,9 +4,9 @@
   "displayName": "Hushit",
   "description": "Hushit: dark theme",
   "publisher": "taleex",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "license": "MIT",
-  "icon": "assets/Hushit.jpg",
+  "icon": "assets/Hushit.png",
   "repository": {
     "type": "git",
     "url": "https://github.com/taleex/Hushit"
